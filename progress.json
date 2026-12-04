@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:42:45.314Z",
+  "generatedAt": "2026-12-04T23:40:23.684Z",
   "source": "warcraftlogs",
   "strategy": "last-10-reports",
   "teams": [
@@ -64,7 +64,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-04T16:42:42.523Z",
+      "lastUpdated": "2026-12-04T23:40:21.124Z",
       "preservedFromPrevious": true
     },
     {
@@ -108,7 +108,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-04T16:42:45.314Z",
+      "lastUpdated": "2026-12-04T23:40:23.684Z",
       "preservedFromPrevious": true
     }
   ]
