@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:06:30.825Z",
+  "generatedAt": "2026-12-07T14:51:52.490Z",
   "source": "warcraftlogs",
   "strategy": "last-10-reports",
   "teams": [
@@ -16,12 +16,12 @@
       "progressText": "6/10 M",
       "rankings": {
         "worldRank": {
-          "number": 3311,
+          "number": 3313,
           "percentile": null,
           "color": "uncommon"
         },
         "regionRank": {
-          "number": 1464,
+          "number": 1465,
           "percentile": null,
           "color": "uncommon"
         },
@@ -64,7 +64,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-07T03:06:28.486Z",
+      "lastUpdated": "2026-12-07T14:51:49.865Z",
       "preservedFromPrevious": true
     },
     {
@@ -80,7 +80,7 @@
       "progressText": "1/10 M",
       "rankings": {
         "worldRank": {
-          "number": 4297,
+          "number": 4299,
           "percentile": null,
           "color": "uncommon"
         },
@@ -108,7 +108,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-07T03:06:30.825Z",
+      "lastUpdated": "2026-12-07T14:51:52.490Z",
       "preservedFromPrevious": true
     }
   ]
