@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:44:34.588Z",
+  "generatedAt": "2026-12-21T21:31:36.229Z",
   "source": "warcraftlogs",
   "strategy": "last-10-reports",
   "teams": [
@@ -64,7 +64,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-21T12:44:31.823Z"
+      "lastUpdated": "2026-12-21T21:31:35.977Z"
     },
     {
       "name": "Templars",
@@ -79,12 +79,12 @@
       "progressText": "1/10 M",
       "rankings": {
         "worldRank": {
-          "number": 4324,
+          "number": 4327,
           "percentile": null,
           "color": "uncommon"
         },
         "regionRank": {
-          "number": 1901,
+          "number": 1904,
           "percentile": null,
           "color": "uncommon"
         },
@@ -107,7 +107,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-21T12:44:34.588Z",
+      "lastUpdated": "2026-12-21T21:31:36.228Z",
       "preservedFromPrevious": true
     }
   ]
