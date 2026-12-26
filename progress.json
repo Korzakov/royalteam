@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:04:47.052Z",
+  "generatedAt": "2026-12-26T20:40:45.796Z",
   "source": "warcraftlogs",
   "strategy": "last-10-reports",
   "teams": [
@@ -64,7 +64,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-26T16:04:44.750Z"
+      "lastUpdated": "2026-12-26T20:40:43.642Z"
     },
     {
       "name": "Templars",
@@ -107,7 +107,7 @@
         }
       ],
       "reportsScanned": 10,
-      "lastUpdated": "2026-12-26T16:04:47.052Z",
+      "lastUpdated": "2026-12-26T20:40:45.796Z",
       "preservedFromPrevious": true
     }
   ]
